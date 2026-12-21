@@ -1,4 +1,4 @@
-# 🤖 Robot balancín, Lenny
+# 🤖 Robot balancín: Lenny
 
 ## Integrantes
 
