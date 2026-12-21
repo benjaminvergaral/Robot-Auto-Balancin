@@ -14,6 +14,8 @@
 
 ## 📖 Descripción del Proyecto
 
+Un robot autobalanceado es un péndulo invertido sobre dos ruedas, cuya estabilidad depende de corregir continuamente su inclinación mediante un sistema de control. En este proyecto se diseñó, fabricó e implementó un prototipo funcional inspirado estéticamente en Lenny, los binoculares de Toy Story.
+
 ---
 
 ## 🗂️ Estructura del Repositorio
