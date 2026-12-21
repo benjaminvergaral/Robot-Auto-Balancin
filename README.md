@@ -31,13 +31,13 @@ Este es el diagrama de conexiones del robot balancín (Arduino UNO, driver L298N
 * Driver Stepper
 * Servomotor SG90
 * Pack Horn Servomotor
-* Resistencia 2200 (2) — *revisar si en el PDF corresponde a 220 Ω*
+* Resistencia 2200 (2)
 * Motor DC + Reductora
 * Driver L298N
 * LEDs (2)
 * Potenciómetro
 * Pulsador
-* Sensor ultrasónico HC-SR04 (faltan 2 según el checklist)
+* Sensor ultrasónico HC-SR04
 
 ### Estructura, terminaciones y Lenny
 
