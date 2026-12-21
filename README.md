@@ -1,8 +1,4 @@
-# Robot balancín, Lenny
-
-## Curso
-
-* ME4250
+# 🤖 Robot balancín, Lenny
 
 ## Integrantes
 
@@ -11,39 +7,25 @@
 * Rolando Cuellar
 * Camilo Guzman
 
-## Diagrama de conexiones
+**Institución:** Universidad de Chile  
+**Asignatura:** ME4250 Mecatrónica (Laboratorio LEMUR - DIMEC)
 
-Este es el diagrama de conexiones del robot balancín (Arduino UNO, driver L298N, motores, portapilas 2×18650 y sensor GY-521/MPU-6500
+---
 
-<img width="821" height="992" alt="WhatsApp Image 2026-12-20 at 22 01 14" src="https://github.com/user-attachments/assets/9fe29dcb-b1bd-411b-b16a-c6a8af98cc21" />
+## 📖 Descripción del Proyecto
 
-## Materiales
+---
 
-### Electrónicos (Kit Arduino)
+## 🗂️ Estructura del Repositorio
 
-* Protoboard 30×10 (1)
-* Arduino UNO R3
-* Cable USB Arduino
-* Cables Dupont MM (5)
-* Cables Dupont MH (5)
-* Cables Dupont HH (5)
-* Stepper 28BYJ-48
-* Driver Stepper
-* Servomotor SG90
-* Pack Horn Servomotor
-* Resistencia 2200 (2)
-* Motor DC + Reductora
-* Driver L298N
-* LEDs (2)
-* Potenciómetro
-* Pulsador
-* Sensor ultrasónico HC-SR04
+Este repositorio contiene toda la documentación y archivos del proyecto, organizados de acuerdo con los requerimientos del curso:
 
-### Estructura, terminaciones y Lenny
+| Directorio | Descripción |
+| :--- | :--- |
+| 📐 **[CAD](./CAD)** | **Modelos y Planos:** Modelos 3D utilizados para diseño y fabricación . |
+| 📦 **[BOM](./BOM)** | **Lista de Materiales (Bill of Materials):** Documento con la lista simple de componentes electrónicos y materiales de fabricación utilizados en el ensamble. |
+| 💻 **[Código](./Codigo)** | **Firmware y Lógica:** Código del proyecto (`.ino`) organizado y comentado. |
+| 🔌 **[Diagramas](./Diagramas)** | **Esquemas y Control:** Diagrama esquemático electrónico (circuital) de las conexiones físicas. |
+| 📹 **[Audiovisual](./Audiovisual)** | **Evidencia Experimental:** Registros multimedia (videos e imágenes) que documentan los avances iterativos y los resultados experimentales finales del prototipo. |
 
-* Madera MDF
-* Acrílico transparente
-* Binoculares de juguete
-* Pintura
-* Huincha aislante
-* Papel aluminio
+---
