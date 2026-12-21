@@ -26,6 +26,6 @@ Este repositorio contiene toda la documentación y archivos del proyecto, organi
 | 📦 **[BOM](./BOM)** | **Lista de Materiales (Bill of Materials):** Documento con la lista simple de componentes electrónicos y materiales de fabricación utilizados en el ensamble. |
 | 💻 **[Código](./Codigo)** | **Firmware y Lógica:** Código del proyecto (`.ino`) organizado y comentado. |
 | 🔌 **[Diagramas](./Diagramas)** | **Esquemas y Control:** Diagrama esquemático electrónico (circuital) de las conexiones físicas. |
-| 📹 **[Audiovisual](./Audiovisual)** | **Evidencia Experimental:** Registros multimedia (videos e imágenes) que documentan los avances iterativos y los resultados experimentales finales del prototipo. |
+| 📹 **[Audiovisual](./Fotos)** | **Evidencia Experimental:** Registros multimedia (videos e imágenes) que documentan los avances iterativos y los resultados experimentales finales del prototipo. |
 
 ---
