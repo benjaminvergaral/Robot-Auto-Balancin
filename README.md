@@ -17,6 +17,8 @@ Este es el diagrama de conexiones del robot balancín (Arduino UNO, driver L298N
 
 <img width="821" height="992" alt="WhatsApp Image 2026-12-20 at 22 01 14" src="https://github.com/user-attachments/assets/9fe29dcb-b1bd-411b-b16a-c6a8af98cc21" />
 
+## Materiales
+
 ### Electrónicos (Kit Arduino)
 
 * Protoboard 30×10 (1)
@@ -37,7 +39,7 @@ Este es el diagrama de conexiones del robot balancín (Arduino UNO, driver L298N
 * Pulsador
 * Sensor ultrasónico HC-SR04 (faltan 2 según el checklist)
 
-### Estructura y terminaciones
+### Estructura, terminaciones y Lenny
 
 * Madera MDF
 * Acrílico transparente
